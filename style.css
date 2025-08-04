@@ -1,0 +1,321 @@
+header{
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo img{
+    height: 100px;
+    width: 200px;
+    padding-left: 50px;
+}
+
+nav a{
+   text-decoration: none;
+  margin-bottom: 100px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding-left: 45px;
+  color: black;
+}
+
+.donate-button a{
+    margin: 50px; 
+    text-decoration: none; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 5px;
+    background-color: cornflowerblue;
+    padding: 20px;
+    padding-left: 30px;
+    padding-right: 30px;
+    color: white;
+    font-size: medium;
+    font-weight: bold;
+}
+
+.donate-button{
+    padding-top: 40px;
+}
+
+.donate-button :hover{
+ background-color: rgb(150, 150, 236);
+}
+
+
+.nav-links{
+    padding-top: 50px;
+    color: black;
+    font-weight: 500;
+}
+
+.nav-links :hover{
+    color: blue;
+}
+
+.blend{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.blend img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.blend h1{
+    font-size: 50px;
+    font-style: uppercase;
+    margin-top: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 200px;
+}
+
+.blend h3{
+    font-size: 20px;
+    font-style: uppercase;
+    margin-top: 100px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 200px;
+}
+
+.numbers{
+    display: block;
+    background-color: rgb(2, 29, 41);
+    padding: 50px;
+    height: 30vh;
+    width: 1000px;
+    text-align: center;
+}
+
+div h1{
+    color:cornflowerblue;
+    align-items: center;
+    text-align: center;
+    font-size: 70px;
+}
+
+div h3{
+    color: white;
+    align-items: center;
+    font-size: medium;
+    text-align: center;
+    font-family: serif;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+}
+
+.img-container{
+    display: flex;
+      padding: 100px;
+}
+
+div img{
+    height: 400px;
+    width: 500px;
+}
+
+.side-text{
+    padding: 30px;
+    justify-content: left;
+    width: 400px;
+}
+
+.side-text h2 {
+    font-size: 30px;
+   text-align: justify;
+}
+
+.side-text p {
+    font-size: large;
+    width: 500px;
+    line-height: 40px;
+}
+
+.project-container{
+    display: flex;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 100px;
+    gap: 30px;
+    justify-content: center;
+    padding-left: 100px;
+}
+
+.project-container p{
+    width: 300px;
+    font-size: medium;
+    line-height: 30px;
+    font-weight: light;
+}
+
+a{
+    text-decoration: none;
+    color: cornflowerblue;
+}
+
+.projects{
+    color: black;
+    font-weight: bolder;
+    font-size: xx-large;
+    padding-left: 520px;
+  
+}
+
+div h2{
+    color: black;
+    text-align: justify;
+    font-weight: bold;
+    font-size: x-large;
+    width: 300px;
+
+}
+
+.container-one img {
+    width: 370px;
+}
+
+.container-two img {
+    width: 370px;
+}
+
+
+.container-three img {
+    width: 370px;
+}
+
+.project-container2{
+    padding: 100px;
+}
+
+.project-container3{
+    display: flex;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 100px;
+    gap: 30px;
+}
+
+.project-container3 p{
+    width: 300px;
+    font-size: medium;
+    line-height: 30px;
+    font-weight: light;
+}
+
+.partners {
+    display: flex;
+    padding: 10px;
+}
+
+.partners img {
+     width: 10%;
+    height: 50%;
+    margin: 20px;
+}
+
+.our-p {
+    text-align: center;
+    padding-top: 100px;
+}
+
+.our-g {
+    text-align: center;
+    padding-top: 100px;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+}
+
+.gallery img {
+    width: 250px;
+    height: 200px;
+    margin: 10px;
+}
+
+footer {
+    padding-top: 50px;
+}
+
+.flex-foot {
+    display: flex;
+    background-color: rgb(2, 29, 41);
+    padding: 50px;
+}
+
+.flex-foot1 {
+    background-color: rgb(2, 29, 41);
+    color: white;
+    font-size: medium;
+    padding-left: 150px;
+}
+
+.copy {
+    padding-left: 50px;
+    padding-bottom: 100px;
+}
+
+
+.text {
+    color: white;
+    font-size: large;
+}
+
+span {
+    color: cornflowerblue;
+    width: 30px;
+}
+
+.contact {
+    color: white;
+    font-size: xx-large;
+}
+
+.nav-links li {
+    list-style: none;
+    line-height: 40px;
+    font-size: large;
+}
+
+.icon-links {
+    list-style: none;
+   display: flex;
+   gap: 10px;
+}
+
+.social-icons {
+    margin-top: 20px;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    padding: 5px 0;
+}
+
+.social-icons a img {
+    width: 50%;
+    height: 24px;
+    transition: tranform 0.3s;
+    padding: 10px 10px;
+}
+
+.icons:hover {
+    transform: scale(1.2);
+}
